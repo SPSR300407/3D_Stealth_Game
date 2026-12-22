@@ -76,3 +76,18 @@ Headphones are required: stereo sound is how you tell left from right.
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+## Contributor Plan — SPSR300407
+
+- **Track:** Audio-First 3D Stealth (*The Silent Heist*) — **Unity 6 LTS (URP) + C#** (headphones required for left/right stereo cues)
+- **Core Loop (3 Rooms):**
+  1. **Guard Hall:** NavMesh patrolling guards, shared noise radius (crouch/walk/sprint + `Space` distraction), and hiding spots (`F` chime).
+  2. **Vault:** Sweeping cameras with spatial hum/rising alert audio and target pickup (`E`).
+  3. **Escape:** Exit trigger while carrying the objective, goal ping (`N`), and quick restart (`R`).
+- **Repo & Scene Hygiene:** Work in prefabs or under `Assets/_Project/Scenes/SPSR300407/SilentHeist_Main.unity`; keep `.meta` files intact; never commit `Library/`, `Temp/`, or `Logs/`; use Git LFS for large assets.
+- **Build & Milestones:**
+  1. Block out the 3 rooms + player movement/footsteps.
+  2. Add NavMesh guards, shared noise/distraction, hiding spots, and alert/chase states.
+  3. Add Vault cameras, pickup (`E`), escape win, audio ping (`N`), and restart (`R`).
+  4. Run playtests with **at least 3 testers** (ideally eyes-closed with headphones), log sources/licenses in `CREDITS.md`, push short notes (tools used, what broke, what I learned), export the build, and record a 2-minute demo video.
